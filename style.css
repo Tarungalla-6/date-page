@@ -1,0 +1,353 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    font-family: Georgia, serif;
+
+    background:
+        radial-gradient(circle at 20% 20%, #ffd9e8, transparent 30%),
+        radial-gradient(circle at 80% 80%, #f8d9e8, transparent 30%),
+        #f8e8eb;
+
+    color: #6d3048;
+}
+
+.page {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+
+    padding: 30px;
+}
+
+
+/* SCREENS */
+
+.screen {
+    display: none;
+
+    width: 100%;
+    max-width: 500px;
+
+    animation: fadeIn 0.6s ease;
+}
+
+.screen.active {
+    display: block;
+}
+
+
+/* CARD */
+
+.card {
+    background: rgba(250, 255, 248, 0.94);
+
+    border-radius: 28px;
+
+    padding: 40px;
+
+    text-align: center;
+
+    box-shadow:
+        0 15px 40px rgba(130, 60, 90, 0.15);
+
+    border: 1px solid rgba(255,255,255,0.7);
+}
+
+
+/* HEADINGS */
+
+h1 {
+    font-size: 32px;
+
+    color: #7b304c;
+
+    line-height: 1.25;
+
+    margin: 20px 0 30px;
+}
+
+
+/* DOG */
+
+.dog {
+    width: 120px;
+    height: 120px;
+
+    margin: auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 70px;
+
+    background: #eeeeea;
+
+    border-radius: 25px;
+}
+
+
+/* TOP ICON */
+
+.top-icon {
+    font-size: 50px;
+}
+
+
+/* LABELS */
+
+label {
+    display: block;
+
+    text-align: left;
+
+    font-weight: bold;
+
+    margin-top: 20px;
+    margin-bottom: 8px;
+
+    font-size: 17px;
+}
+
+
+/* INPUTS */
+
+input,
+select {
+
+    width: 100%;
+
+    padding: 14px;
+
+    border-radius: 12px;
+
+    border: 2px solid #e7a5bc;
+
+    background: #fffafc;
+
+    font-size: 16px;
+
+    color: #633449;
+
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: #d95b8b;
+}
+
+
+/* BUTTON */
+
+button {
+
+    width: 100%;
+
+    margin-top: 25px;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 30px;
+
+    background: #d95788;
+
+    color: white;
+
+    font-size: 17px;
+
+    font-family: Georgia, serif;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.03);
+
+    background: #c84276;
+
+    box-shadow: 0 8px 20px rgba(217,87,136,0.3);
+}
+
+
+/* FOOD */
+
+.food-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 15px;
+
+    margin-top: 25px;
+}
+
+.food {
+
+    padding: 20px 10px;
+
+    border-radius: 18px;
+
+    background: #f7f5f1;
+
+    border: 2px solid transparent;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.food:hover {
+    transform: translateY(-4px);
+}
+
+.food.selected {
+
+    border-color: #dc7197;
+
+    background: #fff0f5;
+
+    box-shadow: 0 5px 15px rgba(210,80,120,0.15);
+}
+
+.food span {
+    font-size: 35px;
+}
+
+.food p {
+    margin-bottom: 0;
+}
+
+
+/* FEE */
+
+.fee-card h1 {
+    font-size: 34px;
+}
+
+.fee-card > p {
+    line-height: 1.6;
+
+    font-size: 16px;
+}
+
+.card-icon {
+    font-size: 40px;
+}
+
+.fee-box {
+
+    margin-top: 25px;
+
+    padding: 22px;
+
+    border: 2px solid #dda6ba;
+
+    border-radius: 18px;
+
+    text-align: left;
+}
+
+.price {
+
+    float: right;
+
+    color: #c63870;
+
+    font-size: 25px;
+}
+
+.fee-box small {
+
+    display: block;
+
+    margin-top: 15px;
+}
+
+a {
+
+    display: block;
+
+    margin-top: 15px;
+
+    cursor: pointer;
+
+    color: #9b6277;
+}
+
+.final {
+
+    margin-top: 20px;
+
+    font-size: 25px;
+
+    font-weight: bold;
+
+    color: #d43870;
+}
+
+
+/* FOOTER */
+
+footer {
+
+    position: fixed;
+
+    bottom: 15px;
+
+    color: #a5667d;
+
+    font-size: 14px;
+}
+
+
+/* ANIMATION */
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* MOBILE */
+
+@media(max-width: 600px) {
+
+    .page {
+        padding: 20px;
+    }
+
+    .card {
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .food-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

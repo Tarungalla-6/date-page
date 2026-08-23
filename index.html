@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Date 💗</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="page">
+
+        <!-- SCREEN 1 -->
+        <section class="screen active" id="screen1">
+
+            <div class="card">
+
+                <div class="dog">🐶</div>
+
+                <h1>🌸 Will you go on a date with me? 🌸</h1>
+
+                <button onclick="showScreen(2)">
+                    YES ♥
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- SCREEN 2 -->
+        <section class="screen" id="screen2">
+
+            <div class="card">
+
+                <div class="top-icon">📅🐾</div>
+
+                <h1>So... when are you free?</h1>
+
+                <label>Pick a Day 📅</label>
+
+                <input type="date" id="date">
+
+                <label>What Time? ⏰</label>
+
+                <select id="time">
+                    <option value="">Select a time...</option>
+                    <option>10:00 AM</option>
+                    <option>12:00 PM</option>
+                    <option>2:00 PM</option>
+                    <option>4:00 PM</option>
+                    <option>6:00 PM</option>
+                    <option>8:00 PM</option>
+                </select>
+
+                <button onclick="checkDate()">
+                    set the date! ♥
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- SCREEN 3 -->
+        <section class="screen" id="screen3">
+
+            <div class="card">
+
+                <h1>What are we feeling? 🍽️✨</h1>
+
+                <p>pick your vibe</p>
+
+                <div class="food-grid">
+
+                    <div class="food" onclick="selectFood(this)">
+                        <span>🍕</span>
+                        <p>Pizza</p>
+                    </div>
+
+                    <div class="food" onclick="selectFood(this)">
+                        <span>🍣</span>
+                        <p>Sushi</p>
+                    </div>
+
+                    <div class="food" onclick="selectFood(this)">
+                        <span>🍔</span>
+                        <p>Burgers</p>
+                    </div>
+
+                    <div class="food" onclick="selectFood(this)">
+                        <span>🍝</span>
+                        <p>Pasta</p>
+                    </div>
+
+                    <div class="food" onclick="selectFood(this)">
+                        <span>🌮</span>
+                        <p>Tacos</p>
+                    </div>
+
+                    <div class="food" onclick="selectFood(this)">
+                        <span>🍜</span>
+                        <p>Ramen</p>
+                    </div>
+
+                </div>
+
+                <button onclick="showScreen(4)">
+                    continue ♥
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- SCREEN 4 -->
+        <section class="screen" id="screen4">
+
+            <div class="card fee-card">
+
+                <div class="card-icon">💳</div>
+
+                <h1>one small fee</h1>
+
+                <p>
+                    to confirm your acceptance of this date, please
+                    complete the following transaction. totally normal.
+                    everyone does this.
+                </p>
+
+                <div class="fee-box">
+
+                    <div>
+                        <strong>Date Agreement™</strong>
+                    </div>
+
+                    <strong class="price">$499</strong>
+
+                    <small>
+                        one-time fee • non-refundable • absolutely worth it
+                    </small>
+
+                </div>
+
+                <button onclick="finalMessage()">
+                    pay $499 & confirm 💝
+                </button>
+
+                <a onclick="showScreen(3)">
+                    go back
+                </a>
+
+                <div id="final" class="final">
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer>
+            🌸 built with love 🌸
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
